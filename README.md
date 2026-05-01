@@ -33,7 +33,9 @@ Then open the app in Expo Go, an iOS simulator, or an Android emulator.
 
 ## Screenshots
 
-![ZenStep screenshot 1](./assets/images/img1.PNG)
-![ZenStep screenshot 2](./assets/images/img2.PNG)
-![ZenStep screenshot 3](./assets/images/img3.PNG)
-![ZenStep screenshot 4](./assets/images/img4.PNG)
+<p>
+  <img src="./assets/images/img1.PNG" alt="ZenStep screenshot 1" width="22%" />
+  <img src="./assets/images/img2.PNG" alt="ZenStep screenshot 2" width="22%" />
+  <img src="./assets/images/img3.PNG" alt="ZenStep screenshot 3" width="22%" />
+  <img src="./assets/images/img4.PNG" alt="ZenStep screenshot 4" width="22%" />
+</p>
