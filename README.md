@@ -1,19 +1,39 @@
-![wireframe1](./assets/images/pic1.JPG)
-![wireframe2](./assets/images/pic2.JPG)
-![wireframe3](./assets/images/pic3.JPG)
-![wireframe4](./assets/images/pic4.JPG)
+# ZenStep
 
-## ZenStep Application
+ZenStep is a mobile wellness app built with Expo and React Native. It helps users track daily movement with a configurable step goal, view progress toward that goal, and log a simple daily mood.
 
-ZenStep is a mobile application designed to help users mindfully track their daily physical activity and emotional state. It integrates with the device's pedometer to display the current day's step count relative to a user-defined daily goal. Users can log their mood (Happy, Neutral, or Sad) throughout the day. The app features a history view to review past activity and mood logs, promoting reflection on patterns over time. Settings allow users to customize their daily step goal, switch between light and dark themes, and manage their stored data.
+The app includes onboarding, a Today screen, historical activity and mood entries, and settings for changing the step goal, switching themes, and clearing saved history. Step data is read from the device pedometer through `expo-sensors`, while user preferences and history are stored locally with AsyncStorage.
 
----
+## Features
 
-## Human Interface Guidelines Implementation
+- Daily step count and circular goal progress
+- Mood logging for happy, neutral, or sad days
+- History view for previous step and mood records
+- Custom step goals
+- Light and dark theme support
+- Local data management
 
- **Clarity** is achieved through a clean visual hierarchy, prominently displaying the most important information – the daily step count and progress – using large, legible typography and a clear circular progress indicator. Standard SF Symbols (via Feather) are used for mood logging and navigation, providing instantly recognizable iconography. Interaction points like buttons and inputs are clearly defined, and the app supports both light and dark modes, respecting user preferences and ensuring readability in different environments. 
+## Tech Stack
 
+- Expo
+- React Native
+- TypeScript
+- Expo Router
+- AsyncStorage
+- Expo Sensors
 
----
+## Getting Started
 
-The application also adheres to the principle of **Deference**, ensuring the UI supports the user's primary goal of tracking steps and mood without overshadowing the content. We utilize standard navigation patterns, including a bottom tab bar for primary sections (Today, History) and a modal presentation for the Settings screen, signaling a distinct, temporary task. **Feedback** is provided through visual cues, such as highlighting the selected mood and displaying confirmation alerts for destructive actions like clearing history. Consistent layout structure across the Today and History screens, along with the use of familiar controls, reinforces **Consistency** and predictability, making the app easier to learn and use. 
+```bash
+npm install
+npm start
+```
+
+Then open the app in Expo Go, an iOS simulator, or an Android emulator.
+
+## Screenshots
+
+![ZenStep screenshot 1](./assets/images/img1.PNG)
+![ZenStep screenshot 2](./assets/images/img2.PNG)
+![ZenStep screenshot 3](./assets/images/img3.PNG)
+![ZenStep screenshot 4](./assets/images/img4.PNG)
